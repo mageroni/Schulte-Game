@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="A daily Schulte table challenge for your focus.">
+  <title>Schulte Game</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="layout">
+    <header>
+      <p class="eyebrow">A LITTLE FOCUS, EVERY DAY</p>
+      <h1>Schulte <span>Game</span></h1>
+      <p>Find the numbers in order. Take a breath, trust your eyes, and beat the clock.</p>
+    </header>
+
+    <section class="dashboard" aria-label="Your progress">
+      <div><span>UNLOCKED</span><strong id="level-stat">Level 1</strong></div>
+      <div><span>TOTAL SCORE</span><strong id="score-stat">0</strong></div>
+      <div><span>DAY STREAK</span><strong id="streak-stat">0</strong></div>
+      <div><span>STREAK FREEZES</span><strong id="freeze-stat">0 / 2</strong></div>
+    </section>
+
+    <section class="card game">
+      <div class="game-heading">
+        <div><p class="eyebrow">YOUR CHALLENGE</p><h2 id="level-title">Level 1</h2></div>
+        <label for="level-select">Play level <select id="level-select"></select></label>
+      </div>
+      <p id="rules"></p>
+      <div class="game-info">
+        <div>Find <strong id="target">—</strong></div>
+        <div>Time left <strong id="timer">—</strong></div>
+        <div>Mistakes <strong id="mistakes">—</strong></div>
+      </div>
+      <div id="board" class="board" aria-label="Number table"></div>
+      <p id="message" class="message" role="status" aria-live="polite">Ready when you are.</p>
+      <button id="start" class="primary">Start level</button>
+    </section>
+
+    <section class="card details">
+      <div>
+        <h2>Make it a habit</h2>
+        <p>Complete a level each UTC day to build your streak. Earn a freeze every 3 different days played, up to 2. A freeze protects one missed day.</p>
+        <label><input id="auto-freeze" type="checkbox"> Automatically use a freeze after one missed day</label>
+      </div>
+      <div>
+        <h2>Your progress</h2>
+        <p id="account-status">Playing as a guest on this device.</p>
+        <button id="account" class="secondary" hidden>Sign in with Google</button>
+        <button id="retry" class="secondary" hidden>Retry saving</button>
+        <p class="small">Guest progress stays in this browser. Sign in to save separate progress across devices.</p>
+      </div>
+    </section>
+    <footer>Built for a mindful moment. Not a medical device.</footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
