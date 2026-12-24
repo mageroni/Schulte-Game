@@ -219,6 +219,7 @@ async function initAccounts() {
     });
     auth.onAuthStateChanged(authInstance, async user => {
       busy = true;
+      if (game) endGame('Your account changed. Start the level again.');
       updateControls();
       account = user;
       storageKey = user ? `user:${user.uid}` : 'guest';
